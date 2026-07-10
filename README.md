@@ -26,22 +26,22 @@ Follow these steps to set up the project on your local machine:
 
 2. Configure Environment:
 
-``bash 
+```bash
 cp .env.example .env
 
 3. Install Dependencies:
 
-``bash 
+```bash
 composer install
 
 4. Generate Application Key:
-``bash 
+```bash
 php artisan key:generate
 
 5. Run Migrations:
-``bash 
+```bash
 php artisan migrate
 
 6. Start the Application:
-``bash 
+```bash
 php artisan serve

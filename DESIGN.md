@@ -10,7 +10,7 @@ To prevent overselling (race conditions) under high concurrency, we use **Atomic
 3. **Waitlist:** If the update query affects 0 rows, the class is full; the student is then routed to the `waitlist` table.
 
 ## Database Schema
-- **live_classes**: Stores `id`, `title`, `max_seats`, and `current_enrollment_count`.
+- **live_classes**: Stores course details including `id`, `tenant_id` (creator ID), `title`, `start_time`, `duration`, `max_seats`, `price`, and `current_enrollment_count`.
 - **enrollments**: Stores `id`, `class_id`, `student_id`, and `status` .
 - **waitlist**: Stores `id`, `class_id`, `student_id`, and `position` .
 
