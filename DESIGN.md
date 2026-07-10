@@ -11,7 +11,7 @@ To prevent overselling (race conditions) under high concurrency, we use **Atomic
 
 ## Database Schema
 - **live_classes**: Stores `id`, `title`, `max_seats`, and `current_enrollment_count`.
-- **enrollments**: Stores `id`, `class_id`, `student_id`, and `status` (ENROLLED/WAITLISTED).
-- **waitlist**: Stores `id`, `class_id`, `student_id`, and `position` (for FIFO order).
+- **enrollments**: Stores `id`, `class_id`, `student_id`, and `status` .
+- **waitlist**: Stores `id`, `class_id`, `student_id`, and `position` .
 
 
