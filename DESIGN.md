@@ -13,5 +13,6 @@ To prevent overselling (race conditions) under high concurrency, we use **Atomic
 - **live_classes**: Stores course details including `id`, `tenant_id` (creator ID), `title`, `start_time`, `duration`, `max_seats`, `price`, and `current_enrollment_count`.
 - **enrollments**: Stores `id`, `class_id`, `student_id`, and `status` .
 - **waitlist**: Stores `id`, `class_id`, `student_id`, and `position` .
+--**Role** : Stores `id`, `name`,
 
 
